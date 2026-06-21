@@ -1,0 +1,7 @@
+// Calcula a média de três notas
+let n1 = 7.5;
+let n2 = 8.0;
+let n3 = 9.5;
+let soma = n1 + n2 + n3;
+let media = soma / 3;
+print media;

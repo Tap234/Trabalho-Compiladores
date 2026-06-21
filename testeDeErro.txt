@@ -1,0 +1,7 @@
+// Código com erro sintático para testar o Panic Mode
+let n1 = 7.5;
+let n2 = 8.0     // ERRO PROPOSITAL: Faltando o ponto e vírgula aqui!
+let n3 = 9.5;
+let soma = n1 + n2 + n3;
+let media = soma / 3;
+print media;

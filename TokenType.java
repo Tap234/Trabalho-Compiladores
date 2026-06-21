@@ -1,0 +1,3 @@
+public enum TokenType {
+    LET, PRINT, ID, INT, REAL, PLUS, MINUS, TIMES, DIV, LPAREN, RPAREN, ASSIGN, SEMICOLON, EOF
+}
